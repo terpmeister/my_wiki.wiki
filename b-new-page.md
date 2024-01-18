@@ -1,5 +1,5 @@
 # this is another new page
 
-![test.txt](files/test.txt)
+![test](files/test.pdf)
 
 ![something](images/test.jpg)
