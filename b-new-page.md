@@ -1,5 +1,5 @@
 # this is another new page
 
-![test](files/test.pdf)
+![test](my_files/test.txt)
 
-![something](images/test.jpg)
+![something](my_images/test.jpg)
