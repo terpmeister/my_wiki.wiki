@@ -1,4 +1,4 @@
-this is a new page
+# this is a new page
 
 ![IMG_1741](https://github.com/terpmeister/my_wiki/assets/4730813/1106c46b-d973-4b97-bc83-170b256b9f6a)
 
