@@ -1,1 +1,1 @@
-this is my sidebar
+[Duck Duck Go](https://duckduckgo.com)
