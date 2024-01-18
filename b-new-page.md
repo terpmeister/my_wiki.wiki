@@ -2,4 +2,4 @@
 
 [[/images/test.txt]]
 
-![something](https://github.com/terpmeister/my_wiki.wiki/files/test.png)
+![something](https://github.com/terpmeister/my_wiki.wiki/images/test.png)
