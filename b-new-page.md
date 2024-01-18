@@ -1,5 +1,5 @@
 # this is another new page
 
-[[/images/test.txt]]
+[[/files/test.txt]]
 
-![something](https://github.com/terpmeister/my_wiki.wiki/images/test.jpg)
+![something](images/test.jpg)
