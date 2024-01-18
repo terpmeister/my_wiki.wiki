@@ -1,4 +1,6 @@
 # this is another new page
 
-[[images/test.txt]]
-[[files/test.png]]
+[[/images/test.txt]]
+
+
+[[/files/test.png]]
